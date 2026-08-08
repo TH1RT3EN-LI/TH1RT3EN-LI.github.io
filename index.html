@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>TH1RT3EN</title>
+    <title>Tianshun Li</title>
     <meta
       name="description"
       data-i18n-content="metaDescription"
@@ -11,6 +11,7 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link
       href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@500;600;700&display=swap"
       rel="stylesheet"
@@ -42,6 +43,15 @@
           <h1 id="about-title" data-i18n="heroName">Tianshun Li</h1>
           <p class="hero-subtitle" data-i18n="heroSubtitle">Robotics Systems, Embodied AI</p>
         </div>
+        <figure class="hero-portrait">
+          <img
+            src="portrait-lifestyle-resume.png"
+            alt="Portrait of Tianshun Li"
+            data-i18n-alt="heroPortraitAlt"
+            width="1122"
+            height="1402"
+          />
+        </figure>
       </section>
 
       <section class="section" id="projects" aria-labelledby="projects-title">
@@ -51,39 +61,52 @@
 
         <article class="project-entry">
           <div class="project-summary">
-            <h3 data-i18n="projectAirGroundTitle">Air-Ground Collaboration</h3>
+            <h3 data-i18n="projectAirGroundTitle">
+              Air–Ground Collaborative Validation Platform for UAV Edge Computing Offloading
+            </h3>
             <p data-i18n="projectAirGroundDescription">
-              An air-ground system for weak-GPS forest environments. I integrated the UAV hardware
-              stack, built ROS 2 links between the UAV, UGV, and ground station, and used
-              relative pose registration with soft time synchronization for shared localization and
-              coordinated tasks.
+              Built a UAV–UGV air–ground collaborative validation platform for UAV edge computing
+              offloading, integrating hardware and software and completing closed-loop validation
+              in simulation and on physical robots. Further explored a training-free hierarchical
+              vision-language navigation pipeline that uses lightweight models for high-frequency
+              perception and invokes a vision-language model (VLM) only when needed, reducing
+              online inference overhead.
             </p>
           </div>
-          <div class="project-media-grid media-scroll-row" data-auto-scroll-row>
+          <div
+            class="project-media-grid"
+            tabindex="0"
+            aria-label="Project media"
+            data-i18n-aria-label="projectMediaLabel"
+          >
             <figure class="media-card">
               <img
                 class="media-image"
                 src="Pasted image.png"
-                alt="Air-ground collaboration system setup"
+                alt="UAV perception platform in the air–ground validation system"
                 data-i18n-alt="airGroundImageOneAlt"
                 loading="lazy"
               />
               <figcaption>
                 <span class="caption-label" data-i18n="airGroundImageOneTitle">UAV</span>
-                <span class="caption-summary" data-i18n="airGroundImageOneSummary"></span>
+                <span class="caption-summary" data-i18n="airGroundImageOneSummary">
+                  Aerial perception platform.
+                </span>
               </figcaption>
             </figure>
             <figure class="media-card">
               <img
                 class="media-image"
                 src="Pasted image (2).png"
-                alt="Air-ground collaboration experiment scene"
+                alt="UGV execution platform in the air–ground validation system"
                 data-i18n-alt="airGroundImageTwoAlt"
                 loading="lazy"
               />
               <figcaption>
                 <span class="caption-label" data-i18n="airGroundImageTwoTitle">UGV</span>
-                <span class="caption-summary" data-i18n="airGroundImageTwoSummary"></span>
+                <span class="caption-summary" data-i18n="airGroundImageTwoSummary">
+                  Ground execution platform.
+                </span>
               </figcaption>
             </figure>
             <figure class="media-card">
@@ -101,12 +124,12 @@
                     aria-label="Real robot demo note"
                     data-i18n-aria-label="realRobotDemoNote"
                     data-i18n-tooltip="airGroundRealTooltip"
-                    data-tooltip="The UAV detects the target, shares its position, and the ground robot navigates to it with online localization."
+                    data-tooltip="The UAV perceives the target; the UGV receives the task and executes navigation."
                     >!</span
                   >
                 </span>
                 <span class="caption-summary" data-i18n="airGroundRealSummary">
-                  The UAV finds the target and guides the UGV to it.
+                  Real-robot closed loop from UAV perception to UGV execution.
                 </span>
               </figcaption>
             </figure>
@@ -125,12 +148,12 @@
                     aria-label="Simulation demo note"
                     data-i18n-aria-label="simDemoNote"
                     data-i18n-tooltip="airGroundSimTooltip"
-                    data-tooltip="Gazebo validation of following, coordinated takeoff and landing, and the full task loop."
+                    data-tooltip="Closed-loop validation of the air-ground collaboration system in simulation."
                     >!</span
                   >
                 </span>
                 <span class="caption-summary" data-i18n="airGroundSimSummary">
-                  Following and coordinated takeoff and landing in simulation.
+                  Air-ground system validation in simulation.
                 </span>
               </figcaption>
             </figure>
@@ -139,15 +162,24 @@
 
         <article class="project-entry">
           <div class="project-summary">
-            <h3 data-i18n="projectMobileManipulatorTitle">ROS 2 Mobile Manipulator</h3>
+            <h3 data-i18n="projectMobileManipulatorTitle">
+              Wheeled Mobile Manipulator with Unified Pose Representation and Visual Closed-Loop
+              Control
+            </h3>
             <p data-i18n="projectMobileManipulatorDescription">
-              A ROS 2 Mecanum mobile manipulation system with distributed modules for drive,
-              localization, navigation, vision, and arm control. It combines STM32 communication,
-              odometry-IMU fusion, AprilTag pose estimation, and arm IK for closed-loop grasping,
-              with Gazebo validation under sensor noise and communication delay.
+              Developed a mobile-manipulation pipeline to bridge navigation and grasping accuracy,
+              using a unified TF pose chain and visual observations to correct the base pose online
+              and form a closed loop from global approach through local refinement to grasp
+              execution. Completed ROS 2 simulation and deployment on physical hardware, with
+              repeat positioning error of approximately ±3 cm.
             </p>
           </div>
-          <div class="project-media-grid">
+          <div
+            class="project-media-grid"
+            tabindex="0"
+            aria-label="Project media"
+            data-i18n-aria-label="projectMediaLabel"
+          >
             <figure class="media-card">
               <div class="video-shell" data-video-card>
                 <video class="media-video" controls preload="metadata" playsinline>
@@ -163,12 +195,12 @@
                     aria-label="Real robot demo note"
                     data-i18n-aria-label="realRobotDemoNote"
                     data-i18n-tooltip="mobileManipulatorRealTooltip"
-                    data-tooltip="The robot navigates to the task area, estimates the target pose from vision, and completes the grasp with the arm."
+                    data-tooltip="The robot approaches globally, refines its pose with local visual feedback, and executes the grasp."
                     >!</span
                   >
                 </span>
                 <span class="caption-summary" data-i18n="mobileManipulatorRealSummary">
-                  Autonomous navigation and vision-guided grasping on the real robot.
+                  Real-robot closed loop: global approach, local refinement, and grasp execution.
                 </span>
               </figcaption>
             </figure>
@@ -187,12 +219,12 @@
                     aria-label="Simulation demo note"
                     data-i18n-aria-label="simDemoNote"
                     data-i18n-tooltip="mobileManipulatorSimTooltip"
-                    data-tooltip="Gazebo closed-loop validation of navigation, localization, and grasping with injected sensor noise and communication delay."
+                    data-tooltip="Simulation validation using the same interfaces and data flow as the real system."
                     >!</span
                   >
                 </span>
                 <span class="caption-summary" data-i18n="mobileManipulatorSimSummary">
-                  End-to-end Gazebo validation from navigation to grasping.
+                  Unified workflow validation across simulation and the physical robot.
                 </span>
               </figcaption>
             </figure>
@@ -201,14 +233,18 @@
 
         <article class="project-entry">
           <div class="project-summary">
-            <h3 data-i18n="projectWheeledHumanoidTitle">Wheeled Humanoid Robot</h3>
+            <h3 data-i18n="projectWheeledHumanoidTitle">Wheel-Arm Humanoid Robot</h3>
             <p data-i18n="projectWheeledHumanoidDescription">
-              A wheeled humanoid platform for autonomous navigation and upper-limb manipulation,
-              focused on deploying learned grasping policies on edge compute for stable real-robot
-              execution.
+              Deployed smolVLA on a wheel-arm humanoid robot for autonomous navigation and
+              upper-limb manipulation, and completed real-robot grasping validation.
             </p>
           </div>
-          <div class="project-media-grid">
+          <div
+            class="project-media-grid"
+            tabindex="0"
+            aria-label="Project media"
+            data-i18n-aria-label="projectMediaLabel"
+          >
             <figure class="media-card">
               <div class="video-shell" data-video-card>
                 <video class="media-video" controls preload="metadata" playsinline>
@@ -224,12 +260,57 @@
                     aria-label="Real robot demo note"
                     data-i18n-aria-label="realRobotDemoNote"
                     data-i18n-tooltip="wheeledHumanoidRealTooltip"
-                    data-tooltip="The robot reaches the target through autonomous navigation. An ACT policy runs in real time on a Jetson Orin Nano for online grasping after training."
+                    data-tooltip="The robot autonomously navigates to the task area, then runs smolVLA on-device to execute the grasp."
                     >!</span
                   >
                 </span>
                 <span class="caption-summary" data-i18n="wheeledHumanoidRealSummary">
-                  Autonomous navigation and learned grasping on the real robot.
+                  Real-robot smolVLA grasping with the wheel-arm humanoid.
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project-entry">
+          <div class="project-summary">
+            <h3 data-i18n="projectWheeledQuadrupedTitle">
+              Modular Payloads and Embodied Task Research for a Quadruped Robot
+            </h3>
+            <p data-i18n="projectWheeledQuadrupedDescription">
+              Using the L1-W platform, investigated modular payloads and embodied tasks, combining
+              a VLM with AnyGrasp for semantic grasping in open-world environments and independently
+              migrating the complete real-robot policy stack to Isaac Sim. Completed Sim2Real
+              semantic grasping, manipulator deployment, and payload functionality validation.
+            </p>
+          </div>
+          <div
+            class="project-media-grid"
+            tabindex="0"
+            aria-label="Project media"
+            data-i18n-aria-label="projectMediaLabel"
+          >
+            <figure class="media-card">
+              <div class="video-shell" data-video-card>
+                <video class="media-video" controls preload="metadata" playsinline>
+                  <source src="good_version_compressed.mp4" type="video/mp4" />
+                </video>
+              </div>
+              <figcaption>
+                <span class="caption-label">
+                  <span data-i18n="simDemo">Simulation demo</span>
+                  <span
+                    class="info-chip"
+                    tabindex="0"
+                    aria-label="Simulation demo note"
+                    data-i18n-aria-label="simDemoNote"
+                    data-i18n-tooltip="wheeledQuadrupedSimTooltip"
+                    data-tooltip="I independently migrated the quadruped's complete real-robot policy stack to Isaac Sim; it is not a vendor-provided companion simulation. The video is accelerated to match real-time playback."
+                    >!</span
+                  >
+                </span>
+                <span class="caption-summary" data-i18n="wheeledQuadrupedSimSummary">
+                  Independent Isaac Sim migration shown at real-time speed.
                 </span>
               </figcaption>
             </figure>
@@ -239,23 +320,77 @@
 
       <section class="section" id="contact" aria-labelledby="contact-title">
         <div class="section-heading">
-          <h2 id="contact-title" data-i18n="contactTitle">Contact</h2>
+          <h2 id="contact-title" data-i18n="contactTitle">Hi!</h2>
         </div>
         <div class="contact-info">
-          <p><a href="mailto:litianshun.cn@gmail.com">litianshun.cn@gmail.com</a></p>
+          <p>
+            <a
+              class="contact-link"
+              href="mailto:litianshun.cn@gmail.com"
+              aria-label="Email litianshun.cn@gmail.com"
+            >
+              <svg
+                class="contact-logo contact-logo-gmail"
+                viewBox="0 0 48 48"
+                aria-hidden="true"
+              >
+                <path fill="#4caf50" d="M45 16.2 40 19l-5 4.7V38h6a4 4 0 0 0 4-4V16.2Z" />
+                <path fill="#1e88e5" d="m3 16.2 5 2.8 5 4.7V38H7a4 4 0 0 1-4-4V16.2Z" />
+                <path fill="#e53935" d="m35 11.2-11 8.3-11-8.3v12.5L24 32l11-8.3V11.2Z" />
+                <path
+                  fill="#c62828"
+                  d="M3 12.5v3.7l10 7.5V11.2L9.9 8.9C7.1 6.8 3 8.8 3 12.5Z"
+                />
+                <path
+                  fill="#fbc02d"
+                  d="M45 12.5v3.7l-10 7.5V11.2l3.1-2.3c2.8-2.1 6.9-.1 6.9 3.6Z"
+                />
+              </svg>
+              <span>litianshun.cn@gmail.com</span>
+            </a>
+          </p>
+          <p>
+            <a
+              class="contact-link"
+              href="https://github.com/TH1RT3EN-LI"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TH1RT3EN-LI on GitHub"
+            >
+              <svg class="contact-logo" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"
+                />
+              </svg>
+              <span>github.com/TH1RT3EN-LI</span>
+            </a>
+          </p>
         </div>
       </section>
+
+      <p class="page-secret">
+        <a
+          href="https://www.nobelprize.org/prizes/physics/2024/hinton/1925103-interview-transcript/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >You are never going to discover that unless you keep going with your beliefs, until you discover why they’re wrong.</a
+        >
+      </p>
     </main>
+
+    <div class="info-tooltip" id="info-tooltip" role="tooltip" aria-hidden="true"></div>
 
     <script>
       (() => {
         const translations = {
           en: {
-            documentTitle: "TH1RT3EN",
+            documentTitle: "Tianshun Li",
             metaDescription:
               "Tianshun Li's academic homepage, featuring robotics systems research, ROS 2 projects, and demo videos.",
             heroName: "Tianshun Li",
             heroSubtitle: "Robotics Systems, Embodied AI",
+            heroPortraitAlt: "Portrait of Tianshun Li",
             languageToggle: "中文",
             languageToggleLabel: "Switch to Chinese",
             navAria: "Main navigation",
@@ -267,47 +402,59 @@
             simDemo: "Simulation demo",
             realRobotDemoNote: "Real robot demo note",
             simDemoNote: "Simulation demo note",
-            projectAirGroundTitle: "Air-Ground Collaboration",
+            projectMediaLabel: "Project media",
+            projectAirGroundTitle:
+              "Air–Ground Collaborative Validation Platform for UAV Edge Computing Offloading",
             projectAirGroundDescription:
-              "An air-ground system for weak-GPS forest environments. I integrated the UAV hardware stack, built ROS 2 links between the UAV, UGV, and ground station, and used relative pose registration with soft time synchronization for shared localization and coordinated tasks.",
+              "Built a UAV–UGV air–ground collaborative validation platform for UAV edge computing offloading, integrating hardware and software and completing closed-loop validation in simulation and on physical robots. Further explored a training-free hierarchical vision-language navigation pipeline that uses lightweight models for high-frequency perception and invokes a vision-language model (VLM) only when needed, reducing online inference overhead.",
             airGroundRealTooltip:
-              "The UAV detects the target, shares its position, and the ground robot navigates to it with online localization.",
-            airGroundImageOneAlt: "Air-ground heterogeneous collaboration system setup",
+              "The UAV perceives the target; the UGV receives the task and executes navigation.",
+            airGroundImageOneAlt: "UAV perception platform in the air–ground validation system",
             airGroundImageOneTitle: "UAV",
-            airGroundImageOneSummary: "",
-            airGroundImageTwoAlt: "Air-ground heterogeneous collaboration experiment scene",
+            airGroundImageOneSummary: "Aerial perception platform.",
+            airGroundImageTwoAlt: "UGV execution platform in the air–ground validation system",
             airGroundImageTwoTitle: "UGV",
-            airGroundImageTwoSummary: "",
+            airGroundImageTwoSummary: "Ground execution platform.",
             airGroundRealSummary:
-              "The UAV finds the target and guides the UGV to it.",
+              "Real-robot closed loop from UAV perception to UGV execution.",
             airGroundSimTooltip:
-              "Gazebo validation of following, coordinated takeoff and landing, and the full task loop.",
+              "Closed-loop validation of the air-ground collaboration system in simulation.",
             airGroundSimSummary:
-              "Following and coordinated takeoff and landing in simulation.",
-            projectMobileManipulatorTitle: "ROS 2 Mobile Manipulator",
+              "Air-ground system validation in simulation.",
+            projectMobileManipulatorTitle:
+              "Wheeled Mobile Manipulator with Unified Pose Representation and Visual Closed-Loop Control",
             projectMobileManipulatorDescription:
-              "A ROS 2 Mecanum mobile manipulation system with distributed modules for drive, localization, navigation, vision, and arm control. It combines STM32 communication, odometry-IMU fusion, AprilTag pose estimation, and arm IK for closed-loop grasping, with Gazebo validation under sensor noise and communication delay.",
+              "Developed a mobile-manipulation pipeline to bridge navigation and grasping accuracy, using a unified TF pose chain and visual observations to correct the base pose online and form a closed loop from global approach through local refinement to grasp execution. Completed ROS 2 simulation and deployment on physical hardware, with repeat positioning error of approximately ±3 cm.",
             mobileManipulatorRealTooltip:
-              "The robot navigates to the task area, estimates the target pose from vision, and completes the grasp with the arm.",
+              "The robot approaches globally, refines its pose with local visual feedback, and executes the grasp.",
             mobileManipulatorRealSummary:
-              "Autonomous navigation and vision-guided grasping on the real robot.",
+              "Real-robot closed loop: global approach, local refinement, and grasp execution.",
             mobileManipulatorSimTooltip:
-              "Gazebo closed-loop validation of navigation, localization, and grasping with injected sensor noise and communication delay.",
+              "Simulation validation using the same interfaces and data flow as the real system.",
             mobileManipulatorSimSummary:
-              "End-to-end Gazebo validation from navigation to grasping.",
-            projectWheeledHumanoidTitle: "Wheeled Humanoid Robot",
+              "Unified workflow validation across simulation and the physical robot.",
+            projectWheeledHumanoidTitle: "Wheel-Arm Humanoid Robot",
             projectWheeledHumanoidDescription:
-              "A wheeled humanoid platform for autonomous navigation and upper-limb manipulation, focused on deploying learned grasping policies on edge compute for stable real-robot execution.",
+              "Deployed smolVLA on a wheel-arm humanoid robot for autonomous navigation and upper-limb manipulation, and completed real-robot grasping validation.",
             wheeledHumanoidRealTooltip:
-              "The robot reaches the target through autonomous navigation and runs an ACT policy in real time on a Jetson Orin Nano to perform online inference and execution of learned grasping skills.",
+              "The robot autonomously navigates to the task area, then runs smolVLA on-device to execute the grasp.",
             wheeledHumanoidRealSummary:
-              "Autonomous navigation and learned grasping on the real robot.",
+              "Real-robot smolVLA grasping with the wheel-arm humanoid.",
+            projectWheeledQuadrupedTitle:
+              "Modular Payloads and Embodied Task Research for a Quadruped Robot",
+            projectWheeledQuadrupedDescription:
+              "Using the L1-W platform, investigated modular payloads and embodied tasks, combining a VLM with AnyGrasp for semantic grasping in open-world environments and independently migrating the complete real-robot policy stack to Isaac Sim. Completed Sim2Real semantic grasping, manipulator deployment, and payload functionality validation.",
+            wheeledQuadrupedSimTooltip:
+              "I independently migrated the quadruped's complete real-robot policy stack to Isaac Sim; it is not a vendor-provided companion simulation. The video is accelerated to match real-time playback.",
+            wheeledQuadrupedSimSummary:
+              "Independent Isaac Sim migration shown at real-time speed.",
           },
           zh: {
-            documentTitle: "TH1RT3EN",
+            documentTitle: "李天顺",
             metaDescription: "李天顺的学术个人主页，展示机器人系统研究、ROS 2 项目与演示视频。",
             heroName: "李天顺",
             heroSubtitle: "Robotics Systems, Embodied AI",
+            heroPortraitAlt: "李天顺的个人照片",
             languageToggle: "EN",
             languageToggleLabel: "Switch to English",
             navAria: "主导航",
@@ -319,40 +466,47 @@
             simDemo: "仿真演示",
             realRobotDemoNote: "真机演示说明",
             simDemoNote: "仿真演示说明",
-            projectAirGroundTitle: "面向林下弱 GPS 环境的空地异构协同系统",
+            projectMediaLabel: "项目图片与视频",
+            projectAirGroundTitle: "面向无人机边缘计算卸载的空地协同验证平台",
             projectAirGroundDescription:
-              "面向林下弱/无 GPS 环境构建空地异构协同系统，完成 UAV 端飞控、算力平台、深度相机与数传模块集成，并搭建 UAV/UGV 双端 ROS2 通信链路与地面站交互。进一步结合相对位姿配准与时间戳软同步，支撑共享定位、任务触发与协同行为，并在 Gazebo 与实机平台完成验证。",
+              "面向无人机边缘计算卸载，搭建 UAV–UGV 空地协同验证平台，完成软硬件集成及仿真、实机闭环验证。进一步探索 training-free 分层视觉语言导航，以轻量模型处理高频感知并按需调用 VLM，降低在线推理开销。",
             airGroundRealTooltip:
-              "无人机自主观测目标后，将目标位置信息发送给地面机器人，后者依托在线定位完成自主导航。",
-            airGroundImageOneAlt: "空地异构协同系统搭建",
+              "UAV 完成目标感知，UGV 接收任务并执行导航。",
+            airGroundImageOneAlt: "空地协同验证系统中的 UAV 感知平台",
             airGroundImageOneTitle: "UAV",
-            airGroundImageOneSummary:
-              "",
-            airGroundImageTwoAlt: "空地异构协同实验场景",
+            airGroundImageOneSummary: "空中感知平台。",
+            airGroundImageTwoAlt: "空地协同验证系统中的 UGV 执行平台",
             airGroundImageTwoTitle: "UGV",
-            airGroundImageTwoSummary: "",
+            airGroundImageTwoSummary: "地面执行平台。",
             airGroundRealSummary:
-              "无人机观测目标后，引导地面机器人完成协同导航。",
-            airGroundSimTooltip: "Gazebo 中对跟随、协同起降与任务闭环的全流程验证。",
-            airGroundSimSummary: "仿真中的跟随与协同起降全流程验证。",
-            projectMobileManipulatorTitle: "基于 ROS2 的麦克纳姆移动操作平台与视觉抓取系统",
+              "UAV 感知—UGV 执行的实机闭环。",
+            airGroundSimTooltip: "空地协同系统的仿真闭环验证。",
+            airGroundSimSummary: "空地协同系统仿真验证。",
+            projectMobileManipulatorTitle: "统一位姿表征与视觉闭环的轮式复合机器人",
             projectMobileManipulatorDescription:
-              "构建基于 ROS2 的麦克纳姆移动操作与视觉抓取系统，将底盘驱动、EKF 融合定位、Nav2 导航、视觉检测与机械臂控制解耦为分布式模块。结合 STM32 串口通信、里程计与 IMU 融合、AprilTag 位姿估计和机械臂 IK，实现从感知定位到抓取执行的闭环，并在含传感器噪声与通信延迟的 Gazebo 环境中完成验证。",
+              "面向移动操作中的导航与抓取精度衔接问题，基于统一 TF 位姿链和视觉观测在线修正底盘位姿，构建“全局接近—局部精调—抓取执行”闭环，并完成 ROS2 仿真与实机部署。重复定位误差约 ±3 cm",
             mobileManipulatorRealTooltip:
-              "机器人自主导航至任务区域后，基于视觉估计目标位姿，并由机械臂完成抓取执行。",
+              "机器人完成全局接近后，利用局部视觉反馈精调底盘位姿，并由机械臂执行抓取。",
             mobileManipulatorRealSummary:
-              "自主导航与视觉引导抓取的真机闭环。",
+              "“全局接近—局部精调—抓取执行”的实机闭环。",
             mobileManipulatorSimTooltip:
-              "在 Gazebo 中注入传感器噪声与通信延迟，完成导航、定位与抓取的闭环验证。",
+              "使用与实机一致的接口和数据流完成仿真验证。",
             mobileManipulatorSimSummary:
-              "Gazebo 中从导航到抓取的完整流程验证。",
+              "仿真与实机的统一流程验证。",
             projectWheeledHumanoidTitle: "轮臂式人形机器人",
             projectWheeledHumanoidDescription:
-              "面向自主导航与上肢操作的轮臂式人形平台，重点在于将学习式抓取策略部署到端侧算力，实现真机上的稳定执行。",
+              "面向自主导航与上肢操作，将 smolVLA 部署至轮臂式机器人，并完成真机抓取验证。",
             wheeledHumanoidRealTooltip:
-              "机器人基于自主导航完成目标抵达，并在端侧 Jetson Orin Nano 上实时部署 ACT 策略，实现训练后抓取技能的在线推理与执行。",
+              "机器人自主导航至任务区域，并由端侧 smolVLA 执行抓取。",
             wheeledHumanoidRealSummary:
-              "真机上的自主导航和学习式抓取执行。",
+              "轮臂式机器人的 smolVLA 真机抓取。",
+            projectWheeledQuadrupedTitle: "四足机器人模块化上装与具身作业研究",
+            projectWheeledQuadrupedDescription:
+              "基于智身 L1-W 开展模块化上装与具身作业研究，结合 VLM 与 AnyGrasp 实现开放场景语义抓取，并独立完成整套真机策略向 Isaac Sim 的迁移。已完成语义抓取 Sim2Real、机械臂部署及上装功能验证。",
+            wheeledQuadrupedSimTooltip:
+              "四足机器人的整套真机策略由本人独立迁移至 Isaac Sim，并非产品配套仿真；演示视频已加速至与真实时间流速一致。",
+            wheeledQuadrupedSimSummary:
+              "独立完成的 Isaac Sim 策略迁移，按真实时间流速播放。",
           },
         };
 
@@ -399,6 +553,73 @@
 
         setLanguage(currentLanguage);
 
+        const infoTooltip = document.querySelector("#info-tooltip");
+        const infoChips = Array.from(document.querySelectorAll(".info-chip"));
+        let activeInfoChip = null;
+        let tooltipFrame = 0;
+
+        function positionInfoTooltip() {
+          tooltipFrame = 0;
+          if (!activeInfoChip) return;
+
+          const chipRect = activeInfoChip.getBoundingClientRect();
+          const tooltipRect = infoTooltip.getBoundingClientRect();
+          const viewportGap = 12;
+          const chipGap = 10;
+          const centeredLeft = chipRect.left + chipRect.width / 2 - tooltipRect.width / 2;
+          const left = Math.min(
+            window.innerWidth - tooltipRect.width - viewportGap,
+            Math.max(viewportGap, centeredLeft),
+          );
+          const above = chipRect.top - tooltipRect.height - chipGap;
+          const top = above >= viewportGap ? above : chipRect.bottom + chipGap;
+
+          infoTooltip.style.left = `${Math.round(left)}px`;
+          infoTooltip.style.top = `${Math.round(top)}px`;
+        }
+
+        function scheduleInfoTooltipPosition() {
+          if (!activeInfoChip || tooltipFrame) return;
+          tooltipFrame = window.requestAnimationFrame(positionInfoTooltip);
+        }
+
+        function showInfoTooltip(chip) {
+          activeInfoChip = chip;
+          infoTooltip.textContent = chip.dataset.tooltip;
+          infoTooltip.setAttribute("data-open", "");
+          infoTooltip.setAttribute("aria-hidden", "false");
+          chip.setAttribute("aria-describedby", infoTooltip.id);
+          scheduleInfoTooltipPosition();
+        }
+
+        function hideInfoTooltip(chip) {
+          if (chip && chip !== activeInfoChip) return;
+          activeInfoChip = null;
+          infoTooltip.removeAttribute("data-open");
+          infoTooltip.setAttribute("aria-hidden", "true");
+          if (tooltipFrame) {
+            window.cancelAnimationFrame(tooltipFrame);
+            tooltipFrame = 0;
+          }
+        }
+
+        infoChips.forEach((chip) => {
+          chip.addEventListener("mouseenter", () => showInfoTooltip(chip));
+          chip.addEventListener("mouseleave", () => {
+            if (document.activeElement !== chip) hideInfoTooltip(chip);
+          });
+          chip.addEventListener("focus", () => showInfoTooltip(chip));
+          chip.addEventListener("blur", () => {
+            if (!chip.matches(":hover")) hideInfoTooltip(chip);
+          });
+          chip.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") hideInfoTooltip(chip);
+          });
+        });
+
+        window.addEventListener("resize", scheduleInfoTooltipPosition);
+        window.addEventListener("scroll", scheduleInfoTooltipPosition, { capture: true, passive: true });
+
         const cards = Array.from(document.querySelectorAll("[data-video-card]"));
         const pageVideos = cards.map((card) => card.querySelector(".media-video"));
 
@@ -417,60 +638,79 @@
         });
 
         const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        const autoScrollRows = Array.from(document.querySelectorAll("[data-auto-scroll-row]"));
+        const mediaRows = Array.from(document.querySelectorAll(".project-media-grid"));
 
-        autoScrollRows.forEach((row) => {
+        mediaRows.forEach((row) => {
           const items = Array.from(row.querySelectorAll(".media-card"));
           if (prefersReducedMotion || items.length < 2) return;
 
           let activeIndex = 0;
           let isPaused = false;
+          let resumeTimer;
+
+          function getVisibleCount() {
+            const itemWidth = items[0].getBoundingClientRect().width;
+            const gap = Number.parseFloat(window.getComputedStyle(row).columnGap) || 0;
+            return Math.max(1, Math.floor((row.clientWidth + gap) / (itemWidth + gap)));
+          }
+
+          function getMaxStartIndex() {
+            return Math.max(0, items.length - getVisibleCount());
+          }
 
           function hasPlayingVideo() {
             return Array.from(row.querySelectorAll("video")).some((video) => !video.paused);
           }
 
           function scrollToNextItem() {
-            if (isPaused || hasPlayingVideo()) return;
+            const maxStartIndex = getMaxStartIndex();
+            if (isPaused || document.hidden || hasPlayingVideo() || maxStartIndex === 0) return;
 
-            activeIndex = (activeIndex + 1) % items.length;
+            activeIndex = activeIndex >= maxStartIndex ? 0 : activeIndex + 1;
             row.scrollTo({
               left: items[activeIndex].offsetLeft - row.offsetLeft,
               behavior: "smooth",
             });
           }
 
-          const intervalId = window.setInterval(scrollToNextItem, 2000);
-
-          row.addEventListener("mouseenter", () => {
+          function pauseAutoScroll() {
+            window.clearTimeout(resumeTimer);
             isPaused = true;
-          });
+          }
 
-          row.addEventListener("mouseleave", () => {
-            isPaused = false;
-          });
+          function resumeAutoScroll(delay = 0) {
+            window.clearTimeout(resumeTimer);
+            resumeTimer = window.setTimeout(() => {
+              isPaused = false;
+            }, delay);
+          }
 
-          row.addEventListener("focusin", () => {
-            isPaused = true;
-          });
+          const intervalId = window.setInterval(scrollToNextItem, 4000);
 
-          row.addEventListener("focusout", () => {
-            isPaused = false;
-          });
+          row.addEventListener("mouseenter", pauseAutoScroll);
+          row.addEventListener("mouseleave", () => resumeAutoScroll());
+          row.addEventListener("focusin", pauseAutoScroll);
+          row.addEventListener("focusout", () => resumeAutoScroll());
+          row.addEventListener("pointerdown", pauseAutoScroll);
+          row.addEventListener("pointerup", () => resumeAutoScroll(4000));
+          row.addEventListener("pointercancel", () => resumeAutoScroll(4000));
 
           row.addEventListener("scroll", () => {
-            const closestItem = items.reduce((closest, item, index) => {
+            const maxStartIndex = getMaxStartIndex();
+            const closestItem = items.slice(0, maxStartIndex + 1).reduce((closest, item, index) => {
               const distance = Math.abs(item.offsetLeft - row.offsetLeft - row.scrollLeft);
               return distance < closest.distance ? { index, distance } : closest;
-            }, { index: activeIndex, distance: Number.POSITIVE_INFINITY });
+            }, { index: 0, distance: Number.POSITIVE_INFINITY });
 
             activeIndex = closestItem.index;
           }, { passive: true });
 
           window.addEventListener("pagehide", () => {
             window.clearInterval(intervalId);
+            window.clearTimeout(resumeTimer);
           });
         });
+
       })();
     </script>
   </body>
