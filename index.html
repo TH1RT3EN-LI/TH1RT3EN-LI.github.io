@@ -233,47 +233,6 @@
 
         <article class="project-entry">
           <div class="project-summary">
-            <h3 data-i18n="projectWheeledHumanoidTitle">Wheel-Arm Humanoid Robot</h3>
-            <p data-i18n="projectWheeledHumanoidDescription">
-              Deployed smolVLA on a wheel-arm humanoid robot for autonomous navigation and
-              upper-limb manipulation, and completed real-robot grasping validation.
-            </p>
-          </div>
-          <div
-            class="project-media-grid"
-            tabindex="0"
-            aria-label="Project media"
-            data-i18n-aria-label="projectMediaLabel"
-          >
-            <figure class="media-card">
-              <div class="video-shell" data-video-card>
-                <video class="media-video" controls preload="metadata" playsinline>
-                  <source src="视频6.mp4" type="video/mp4" />
-                </video>
-              </div>
-              <figcaption>
-                <span class="caption-label">
-                  <span data-i18n="realRobotDemo">Real robot demo</span>
-                  <span
-                    class="info-chip"
-                    tabindex="0"
-                    aria-label="Real robot demo note"
-                    data-i18n-aria-label="realRobotDemoNote"
-                    data-i18n-tooltip="wheeledHumanoidRealTooltip"
-                    data-tooltip="The robot autonomously navigates to the task area, then runs smolVLA on-device to execute the grasp."
-                    >!</span
-                  >
-                </span>
-                <span class="caption-summary" data-i18n="wheeledHumanoidRealSummary">
-                  Real-robot smolVLA grasping with the wheel-arm humanoid.
-                </span>
-              </figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <article class="project-entry">
-          <div class="project-summary">
             <h3 data-i18n="projectWheeledQuadrupedTitle">
               Modular Payloads and Embodied Task Research for a Quadruped Robot
             </h3>
@@ -290,6 +249,23 @@
             aria-label="Project media"
             data-i18n-aria-label="projectMediaLabel"
           >
+            <figure class="media-card">
+              <img
+                class="media-image"
+                src="quadruped-firefighting-payload.jpg"
+                alt="L1-W wheeled quadruped robot carrying a fire-extinguisher payload"
+                data-i18n-alt="wheeledQuadrupedPayloadImageAlt"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="caption-label" data-i18n="wheeledQuadrupedPayloadImageTitle">
+                  Firefighting payload
+                </span>
+                <span class="caption-summary" data-i18n="wheeledQuadrupedPayloadImageSummary">
+                  Wheeled quadruped equipped with a modular fire-extinguisher payload.
+                </span>
+              </figcaption>
+            </figure>
             <figure class="media-card">
               <div class="video-shell" data-video-card>
                 <video class="media-video" controls preload="metadata" playsinline>
@@ -433,17 +409,15 @@
               "Simulation validation using the same interfaces and data flow as the real system.",
             mobileManipulatorSimSummary:
               "Unified workflow validation across simulation and the physical robot.",
-            projectWheeledHumanoidTitle: "Wheel-Arm Humanoid Robot",
-            projectWheeledHumanoidDescription:
-              "Deployed smolVLA on a wheel-arm humanoid robot for autonomous navigation and upper-limb manipulation, and completed real-robot grasping validation.",
-            wheeledHumanoidRealTooltip:
-              "The robot autonomously navigates to the task area, then runs smolVLA on-device to execute the grasp.",
-            wheeledHumanoidRealSummary:
-              "Real-robot smolVLA grasping with the wheel-arm humanoid.",
             projectWheeledQuadrupedTitle:
               "Modular Payloads and Embodied Task Research for a Quadruped Robot",
             projectWheeledQuadrupedDescription:
               "Using the L1-W platform, investigated modular payloads and embodied tasks, combining a VLM with AnyGrasp for semantic grasping in open-world environments and independently migrating the complete real-robot policy stack to Isaac Sim. Completed Sim2Real semantic grasping, manipulator deployment, and payload functionality validation.",
+            wheeledQuadrupedPayloadImageAlt:
+              "L1-W wheeled quadruped robot carrying a fire-extinguisher payload",
+            wheeledQuadrupedPayloadImageTitle: "Firefighting payload",
+            wheeledQuadrupedPayloadImageSummary:
+              "Wheeled quadruped equipped with a modular fire-extinguisher payload.",
             wheeledQuadrupedSimTooltip:
               "I independently migrated the quadruped's complete real-robot policy stack to Isaac Sim; it is not a vendor-provided companion simulation. The video is accelerated to match real-time playback.",
             wheeledQuadrupedSimSummary:
@@ -493,16 +467,12 @@
               "使用与实机一致的接口和数据流完成仿真验证。",
             mobileManipulatorSimSummary:
               "仿真与实机的统一流程验证。",
-            projectWheeledHumanoidTitle: "轮臂式人形机器人",
-            projectWheeledHumanoidDescription:
-              "面向自主导航与上肢操作，将 smolVLA 部署至轮臂式机器人，并完成真机抓取验证。",
-            wheeledHumanoidRealTooltip:
-              "机器人自主导航至任务区域，并由端侧 smolVLA 执行抓取。",
-            wheeledHumanoidRealSummary:
-              "轮臂式机器人的 smolVLA 真机抓取。",
             projectWheeledQuadrupedTitle: "四足机器人模块化上装与具身作业研究",
             projectWheeledQuadrupedDescription:
               "基于智身 L1-W 开展模块化上装与具身作业研究，结合 VLM 与 AnyGrasp 实现开放场景语义抓取，并独立完成整套真机策略向 Isaac Sim 的迁移。已完成语义抓取 Sim2Real、机械臂部署及上装功能验证。",
+            wheeledQuadrupedPayloadImageAlt: "搭载灭火器上装的 L1-W 轮足四足机器人",
+            wheeledQuadrupedPayloadImageTitle: "消防上装",
+            wheeledQuadrupedPayloadImageSummary: "轮足四足机器人搭载模块化灭火器上装。",
             wheeledQuadrupedSimTooltip:
               "四足机器人的整套真机策略由本人独立迁移至 Isaac Sim，并非产品配套仿真；演示视频已加速至与真实时间流速一致。",
             wheeledQuadrupedSimSummary:
